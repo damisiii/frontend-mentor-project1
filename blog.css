@@ -1,0 +1,64 @@
+.one{
+    background-color:  hsl(47, 88%, 63%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh  ;
+}
+
+.two{
+    background-color: white ;
+    border:  solid black;
+     border-radius: 10px;
+     width: 25%;
+     /* height:100%; */
+     margin: auto;
+     padding: 20px;
+     /* margin-top: 80px; */
+        /* text-align: center; */
+        /* border-width: 10px; */
+        border-radius:30px ;
+        font-family: figtree;
+        /* align-items: center; */
+        /* margin-bottom: auto; */
+    box-shadow: black 10px 10px 5px 0px;
+        
+}
+.dog{
+   background-color: hsl(47, 88%, 63%);
+   border-radius: 3px;
+   /* width: 75px; */
+    /* height: 20px; */
+   border-width: 10px;
+   padding: 5px;
+   text-align: left;
+}
+.hill{
+    width: 8%;
+    height: 10%;
+    border-radius: 3px;
+    float: left;
+    
+}
+.cat{
+    /* padding: 10px; */
+    border-radius: 20px;
+    width: 100%;
+    margin-bottom: 15px;
+    /* height: 100%; */
+}
+.four{
+    text-align: left;
+}
+.five{
+    text-align: left;
+    font-size: x-large;
+}
+.six{
+    text-align: left;
+    }
+.nine{
+    text-align: left;
+    color: gray;
+}
+
